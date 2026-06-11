@@ -1,0 +1,56 @@
+# Project 2 – Data Classification Using AI
+## DecodeLabs · Industrial Training Kit · Batch 2026
+
+---
+
+### 🚀 How to Run
+
+**Step 1 — Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+**Step 2 — Launch the app**
+```bash
+streamlit run app.py
+```
+
+**Step 3 — Open your browser**
+```
+http://localhost:8501
+```
+
+---
+
+### 📦 Project Structure
+```
+project2_decodelabs/
+├── app.py            ← Main Streamlit application
+├── requirements.txt  ← Python dependencies
+└── README.md         ← This file
+```
+
+---
+
+### 🧠 What this project covers
+
+| Component | Details |
+|-----------|---------|
+| Dataset | Iris Benchmark (150 samples, 3 classes, 4 features) |
+| Algorithm | K-Nearest Neighbors (KNN) |
+| Preprocessing | StandardScaler (mean=0, variance=1) |
+| Split | Configurable train/test split (default 80/20) |
+| Metrics | Accuracy, F1 Score, Confusion Matrix |
+| Visualization | Scatter, Correlation Heatmap, Box Plots, Elbow Curve |
+| Live Predictor | Real-time species prediction from custom input |
+
+---
+
+### ⚙️ Sidebar Controls
+- **K Neighbors** — tune between 1 and 20
+- **Test Size** — adjust the train/test split ratio
+- **X / Y Axis Features** — choose which features to plot
+
+---
+
+*Powered by DecodeLabs · Built with Streamlit + Scikit-learn*
